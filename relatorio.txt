@@ -1,0 +1,50 @@
+====================================================
+RELATÓRIO DE ANALYTICS — TECHFIX (DIDÁTICO)
+Gerado em: 27/11/2026, 16:40:15
+====================================================
+
+📊 MÉTRICAS GERAIS
+Sessões registradas: 1
+Eventos totais: 45
+Tempo médio por sessão: 139s
+Scroll médio: 100%
+Taxa de conversão (form enviado): 300%
+Taxa de abandono (form iniciado, não enviado): 0%
+
+📋 ANÁLISE DOS FORMULÁRIOS
+Formulários enviados: 3
+Com mensagem: 3 (100%)
+Tamanho médio da mensagem: 27 caracteres
+Personas distintas declaradas: 1
+
+Distribuição por persona:
+  • estudante: 3 (100%)
+
+Distribuição por serviço:
+  • Remoção de vírus: 2 (67%)
+  • Outro: 1 (33%)
+
+Cruzamento persona × serviço:
+  • estudante + Remoção de vírus: 2
+  • estudante + Outro: 1
+
+Dispositivo: mobile 0, desktop 3
+Horário: manhã 0, tarde 3, noite 0
+
+🎯 CLIQUES EM CTAs
+• form-submit: 3 cliques (100%)
+
+⏱️ TEMPO MÉDIO POR SEÇÃO
+• hero: 0s (média)
+• servicos: 1s (média)
+• conteudo: 1s (média)
+• contato: 34s (média)
+
+📜 DISTRIBUIÇÃO DE SCROLL
+• 0-25%: 0 sessão(ões) (0%)
+• 26-50%: 0 sessão(ões) (0%)
+• 51-75%: 0 sessão(ões) (0%)
+• 76-100%: 1 sessão(ões) (100%)
+
+====================================================
+FIM DO RELATÓRIO

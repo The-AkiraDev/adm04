@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Equipe Estratégia | Cursos Preparatórios</title>
+
+<style>
+:root {
+  --verde: #16a34a;
+  --verde-escuro: #15803d;
+  --preto: #07130b;
+  --fundo: #f4f8f5;
+  --texto: #101b14;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--preto);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: white;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #4ade80;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #4ade80;
+}
+
+.hero {
+  background: linear-gradient(135deg, #07130b, #166534);
+  color: white;
+  padding: 90px 7%;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #4ade80;
+}
+
+.hero p {
+  color: #d1e7d7;
+  margin-bottom: 25px;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--verde);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.botao:hover {
+  background: var(--verde-escuro);
+  transform: translateY(-2px);
+}
+
+.diferenciais {
+  background: #102017;
+  padding: 30px;
+  border-radius: 14px;
+}
+
+.diferenciais h3 {
+  color: #4ade80;
+  margin-bottom: 15px;
+}
+
+.diferenciais li {
+  color: white;
+  margin: 12px 0;
+  list-style: none;
+}
+
+section {
+  padding: 65px 7%;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.cursos {
+  background: var(--fundo);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border: 1px solid #dce7df;
+  border-radius: 14px;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--verde);
+  box-shadow: 0 10px 25px #16a34a25;
+}
+
+.card .icone {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.metodologia {
+  max-width: 800px;
+  margin: auto;
+}
+
+.metodologia h3 {
+  margin: 22px 0 8px;
+}
+
+.metodologia p {
+  color: #64748b;
+}
+
+.destaque {
+  background: #dcfce7;
+  border-left: 4px solid var(--verde);
+  padding: 18px;
+  margin: 25px 0;
+  border-radius: 8px;
+}
+
+.contato {
+  background: var(--fundo);
+}
+
+.formulario {
+  max-width: 550px;
+  background: white;
+  margin: auto;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #dce7df;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.formulario label {
+  font-weight: bold;
+}
+
+.formulario button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: var(--preto);
+  color: white;
+  padding: 40px 7%;
+  text-align: center;
+}
+
+footer span {
+  color: #4ade80;
+}
+
+@media(max-width: 750px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 6px;
+    font-size: 13px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">EQUIPE <span>ESTRATÉGIA</span></div>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#metodologia">Metodologia</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+  <div>
+    <h1>Seu futuro começa com uma <span>estratégia!</span></h1>
+
+    <p>
+      Prepare-se para os maiores vestibulares e concursos
+      militares do Brasil. Estude com foco, disciplina
+      e estratégia para conquistar sua aprovação.
+    </p>
+
+    <a href="#cursos" class="botao">CONHEÇA NOSSOS CURSOS →</a>
+  </div>
+
+  <div class="diferenciais">
+    <h3>POR QUE ESCOLHER A EQUIPE ESTRATÉGIA?</h3>
+    <ul>
+      <li>✓ Preparação direcionada</li>
+      <li>✓ Conteúdo organizado</li>
+      <li>✓ Questões e simulados</li>
+      <li>✓ Planejamento de estudos</li>
+      <li>✓ Foco na aprovação</li>
+    </ul>
+  </div>
+
+</section>
+
+<section class="cursos" id="cursos">
+
+  <h2 class="titulo">NOSSOS CURSOS</h2>
+
+  <p class="subtitulo">
+    Escolha seu objetivo e comece sua preparação!
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="icone">🎓</div>
+      <h3>ENEM</h3>
+      <p>Preparação completa para o Exame Nacional do Ensino Médio.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">📚</div>
+      <h3>PISM Módulo I</h3>
+      <p>Preparação para a primeira etapa do PISM.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">📖</div>
+      <h3>PISM Módulo II</h3>
+      <p>Preparação direcionada para a segunda etapa do PISM.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🏆</div>
+      <h3>PISM Módulo III</h3>
+      <p>Preparação intensiva para a etapa final do PISM.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🎖️</div>
+      <h3>EsPCEx</h3>
+      <p>Curso preparatório para a Escola Preparatória de Cadetes do Exército.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">✈️</div>
+      <h3>EPCAR</h3>
+      <p>Preparação para a Escola Preparatória de Cadetes do Ar.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🪖</div>
+      <h3>ESA</h3>
+      <p>Preparação para a Escola de Sargentos das Armas.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🛩️</div>
+      <h3>EEAR</h3>
+      <p>Preparação para a Escola de Especialistas de Aeronáutica.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">⭐</div>
+      <h3>AFA</h3>
+      <p>Preparação para a Academia da Força Aérea.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🚢</div>
+      <h3>EFOMM</h3>
+      <p>Preparação para a Escola de Formação de Oficiais da Marinha Mercante.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🧠</div>
+      <h3>ITA</h3>
+      <p>Preparação para o Instituto Tecnológico de Aeronáutica.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">🔬</div>
+      <h3>IME</h3>
+      <p>Preparação para o Instituto Militar de Engenharia.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">⚓</div>
+      <h3>EN — Escola Naval</h3>
+      <p>Preparação para o concurso de ingresso na Escola Naval.</p>
+    </article>
+
+    <article class="card">
+      <div class="icone">⚓</div>
+      <h3>CFN</h3>
+      <p>Preparação para o Corpo de Fuzileiros Navais.</p>
+    </article>
+
+  </div>
+
+</section>
+
+<section id="metodologia">
+
+  <div class="metodologia">
+
+    <h2 class="titulo">NOSSA METODOLOGIA</h2>
+
+    <p class="subtitulo">
+      Uma preparação inteligente faz a diferença.
+    </p>
+
+    <div class="destaque">
+      💡 A aprovação é resultado de planejamento,
+      dedicação, disciplina e estratégia.
+    </div>
+
+    <h3>1. Planejamento</h3>
+    <p>Organize seus horários e estabeleça metas de estudo.</p>
+
+    <h3>2. Aprendizado</h3>
+    <p>Estude os conteúdos fundamentais de cada disciplina.</p>
+
+    <h3>3. Exercícios</h3>
+    <p>Resolva questões e provas anteriores.</p>
+
+    <h3>4. Revisão</h3>
+    <p>Revise os assuntos regularmente para consolidar o conhecimento.</p>
+
+    <h3>5. Aprovação</h3>
+    <p>Mantenha a constância e trabalhe diariamente pelo seu objetivo.</p>
+
+  </div>
+
+</section>
+
+<section class="contato" id="contato">
+
+  <h2 class="titulo">FAÇA PARTE DA EQUIPE ESTRATÉGIA</h2>
+
+  <p class="subtitulo">
+    Entre em contato e conheça nossos cursos!
+  </p>
+  
+  <form class="formulario" id="formulario">
+
+    <label>Nome completo</label>
+    <input type="text" id="nome" placeholder="Seu nome" required>
+
+    <label>E-mail</label>
+    <input type="email" id="email" placeholder="Seu e-mail" required>
+
+    <label>WhatsApp</label>
+    <input type="tel" id="telefone" placeholder="Seu telefone" required>
+
+    <label>Curso de interesse</label>
+    <select id="curso" required>
+      <option value="">Selecione seu curso</option>
+      <option>ENEM</option>
+      <option>PISM Módulo I</option>
+      <option>PISM Módulo II</option>
+      <option>PISM Módulo III</option>
+      <option>EsPCEx</option>
+      <option>EPCAR</option>
+      <option>ESA</option>
+      <option>EEAR</option>
+      <option>AFA</option>
+      <option>EFOMM</option>
+      <option>ITA</option>
+      <option>IME</option>
+      <option>EN</option>
+      <option>CFN</option>
+    </select>
+
+    <label>Mensagem</label>
+    <textarea id="mensagem" rows="4"
+      placeholder="Conte-nos sobre seu objetivo"></textarea>
+
+    <button type="submit" class="botao">
+      SOLICITAR INFORMAÇÕES →
+    </button>
+
+  </form>
+
+</section>
+
+</main>
+
+<footer>
+  <h3>EQUIPE <span>ESTRATÉGIA</span></h3>
+  <p>Educação, disciplina e aprovação.</p>
+  <p>© 2026 Equipe Estratégia. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+document.getElementById('formulario').addEventListener('submit', function(e) {
+
+  e.preventDefault();
+
+  const nome = document.getElementById('nome').value;
+  const email = document.getElementById('email').value;
+  const telefone = document.getElementById('telefone').value;
+  const curso = document.getElementById('curso').value;
+  const mensagem = document.getElementById('mensagem').value;
+
+  alert(
+    'Obrigado, ' + nome +
+    '! Seus dados foram preenchidos. Entre em contato com nossa equipe para concluir sua solicitação.'
+  );
+
+  this.reset();
+
+});
+</script>
+
+</body>
+</html>
